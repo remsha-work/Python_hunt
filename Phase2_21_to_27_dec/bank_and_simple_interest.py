@@ -1,6 +1,6 @@
 # bank and simple intrest calculations
 loan_amt = int(input("enter the amount you have taken a loan($):"))
-rate = int(input("enter the amount of rate(%) of interest:"))
+rate = float(input("enter the amount of rate(%) of interest:"))
 years = int(input("enter the duration (years):"))
 
 '''
