@@ -40,6 +40,6 @@ else:
     
 
 print(f"The Amount in without the tip is $:{bill}")
-print(f"the tip in value will be ${tip_in_value}")
-print(f"the total amount after the tip value is added $:{total_bill_tip}")
-print(f"the countro of each person will be $:{each_pay}")
+print(f"the tip in value will be {tip_in_value}")
+print(f"the total amount after the tip will be $:{total_bill_tip}")
+print(f"the countro of each person will be $:{countro}")
