@@ -1,0 +1,13 @@
+sentence = input("Enter a sentence: ")
+lenght = len(sentence)
+print("Characters with spaces ",lenght)
+words = sentence.split()
+word_count = len(words)
+print("Words: ",word_count)
+long = max(words, key=len) 
+print("Longest word: ",long)
+short = min(words,key=len)
+print("Shortest word: ",short)
+reversed_str = words[::-1] # why taken words cause it is in a list form so that word revser in order not an enteir spellings 
+print("Reversed String: ",reversed_str)
+print(f"{" ".join(reversed_str)}")
